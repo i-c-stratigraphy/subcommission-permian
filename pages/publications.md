@@ -28,7 +28,7 @@ _Permophiles Editor_
 Museum of Nature South Tyrol  
 Bindergasse/Via Bottai 1, 39100 Bozen/Bolzano, Italy  
 Tel.+39 0471 416883  
-E-mail: <Ivan.RodriguezBarreiro@naturmuseum.it>  
+E-mail: <ivan.rodriguez.barreiro@uvigo.gal>  
 
  or
  
